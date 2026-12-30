@@ -70,18 +70,22 @@ Enter the credit for whoever took your hero image. Please only use images you ha
 
 Enter suitable alt-text which describes the content of your hero image. Be accurate and concise. [Here's a blog post with tips on writing good alt text!](https://supercooldesign.co.uk/blog/how-to-write-good-alt-text)
 
-## Neighbourhood information
+## Neighbourhoods
 
 Depending on your account permissions you might not be able to edit all of the fields in this section. If you need to amend the information in fields which you're not able to directly edit, [contact the PlaceCal team](mailto:support@placecal.org).&#x20;
 
-### Main neighbourhood
+### Neighbourhoods
 
-This defines the area covered by your PlaceCal site. It should be as accurate and specific as possible. This is configured by the PlaceCal team when [setting up a site](add-a-site.md).
+This is the list of [Neighbourhoods](../reference/glossary/neighbourhoods.md) your PlaceCal site covers. Partners in any of them can appear on your site, and they all count equally. It should be as accurate and specific as possible. This is configured by the PlaceCal team when [setting up a site](add-a-site.md).
 
-### Neighbourhood information display
+To add an area, click **Add neighbourhood** and choose it. To remove one, click the cross next to it. Then click **Save**.
 
-This setting tells PlaceCal how much detail to show on the list of Partners associated with your site. By default this is set to [Ward](../reference/glossary/wards.md), but for sites which cover larger areas it might be useful to set this to display the [District](../reference/glossary/districts.md).&#x20;
+Adding a neighbouring area can be particularly useful for groups based just on the other side of a jurisdictional boundary but which commonly serve the community served by the PlaceCal site.
 
-### Other neighbourhoods to include
+If your site is for a [Partnership](../reference/glossary/partnerships.md), it shows that Partnership's Partners in these neighbourhoods. With no neighbourhoods listed, it shows all of that Partnership's Partners, wherever they are.
 
-This adds other geographical regions to your PlaceCal site. This can be particularly useful for sites which handle a lot of edge cases—groups based just on the other side of a jurisdictional boundary but which commonly serve the community served by the PlaceCal site.&#x20;
+The names of these areas aren't shown as your site's location. That comes from the [Place name](configure-a-site.md#place-name).
+
+### Display level
+
+This setting tells PlaceCal how much detail to show in the location labels next to Partners and events. By default this is set to [Ward](../reference/glossary/wards.md), but for sites which cover larger areas it might be useful to set this to display the [District](../reference/glossary/districts.md).&#x20;
